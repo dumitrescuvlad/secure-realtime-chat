@@ -9,7 +9,6 @@
 ![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)
 
 > A production-oriented **mobile chat application** built with an **offline-first architecture**, real-time WebSocket synchronization, and robust security patterns.
-> Designed as a **portfolio-ready full-stack project** to demonstrate modern mobile, backend, and real-time engineering practices.
 
 ---
 
