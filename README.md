@@ -10,6 +10,12 @@
 
 > A production-oriented **mobile chat application** built with an **offline-first architecture**, real-time WebSocket synchronization, and robust security patterns.
 
+<p align="center">
+  <img src="docs/gifs/Intro.gif" width="22%" />
+  <img src="docs/gifs/Chat.gif" width="22%" />
+  <img src="docs/gifs/Archive-Delete.gif" width="22%" />
+  <img src="docs/gifs/Group.gif" width="22%" />
+</p>
 ---
 
 ## 📱 Application Overview
