@@ -1,0 +1,89 @@
+# GitHub docs
+# Learn more: https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# -------------------------------------------------------------------------
+# Global: Useful for both frontend (Expo) and backend (Node.js)
+# -------------------------------------------------------------------------
+
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+*.env
+*.env.*
+.env*.local
+frontend/.env
+backend/.env
+
+# Build outputs
+dist/
+build/
+
+# Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.log
+
+# TypeScript
+*.tsbuildinfo
+
+# macOS
+.DS_Store
+*.pem
+
+# -------------------------------------------------------------------------
+# Expo / React Native (frontend)
+# -------------------------------------------------------------------------
+
+.expo/
+.expo-shared
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# Example file or unnecessary export
+app-example
+
+# Generated native folders
+/ios
+/android
+
+# -------------------------------------------------------------------------
+# Backend-specific (Node.js / Express)
+# -------------------------------------------------------------------------
+
+# If backend uses TypeScript output
+chat-app-backend/dist/
+chat-app-backend/build/
+
+# Prisma (if you use it)
+prisma/*.db
+
+# Local process files
+.pids
+*.pid
+*.seed
+
+# Nodemon
+nodemon.json
+
+android/app/google-services.json
+
+ios/GoogleService-Info.plist
+
+*.log
